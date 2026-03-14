@@ -8,7 +8,16 @@
 .obsidian/plugins/*/cache/
 *.base
 
+# Obsidian plugins (contain sensitive data, users should install their own)
+.obsidian/plugins/*/
+!.obsidian/plugins/better-word-count/manifest.json
+!.obsidian/plugins/dataview/manifest.json
+!.obsidian/plugins/obsidian-git/manifest.json
+
 # Sync/Backup files (optional, depending on setup)
 *.sync-conflict-*
 *.conflict-*
 *.backup-*.md
+
+# Make.md files
+.makemd/

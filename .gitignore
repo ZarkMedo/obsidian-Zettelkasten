@@ -1,0 +1,14 @@
+# Obsidian cache and workspace files
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspaces.json
+.obsidian/cache
+.obsidian/cache/
+.obsidian/plugins/*/cache
+.obsidian/plugins/*/cache/
+*.base
+
+# Sync/Backup files (optional, depending on setup)
+*.sync-conflict-*
+*.conflict-*
+*.backup-*.md
